@@ -23,6 +23,6 @@ typology
 - Sp8(w7)
 - Sp827
 - Chol-Sang
-- VFLE (3123)
+- VFEL (2143)
 - [S]Lu/E/i
 
