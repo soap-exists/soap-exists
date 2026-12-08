@@ -11,9 +11,9 @@ byi
 - might have adhd but im NOT diagnosed
 
 dni
+- extremely sensitive ppl
 - proshippers + other shippers
 - ichance shippers ichance legit sucks ass
-- disrespect discomfs + triggers
 - trump + ice + israel supporters
 - hb + hh (unless oomfs)
 
