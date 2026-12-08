@@ -19,10 +19,7 @@ dni
 
 typology
 - ESTP
-- Se > Ti > Fe > Ni
-- Sp8(w7)
-- Sp827
+- So8(w7)
 - Chol-Sang
 - VFEL (2143)
-- [S]Lu/E/i
 
