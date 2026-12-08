@@ -2,8 +2,7 @@ intro
 - soap / kins / claims
 - they / them but idm any
 - 🇭🇳 + 🇻🇪 + 🇵🇸
-- minor
-- fictkin
+- 15 yo
 
 byi
 - im a dry txter sorry but not really
