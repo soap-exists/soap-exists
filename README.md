@@ -14,7 +14,7 @@ dni
 - proshippers + other shippers
 - ichance shippers ichance legit sucks ass
 - trump + ice + israel supporters
-- hb + hh (unless oomfs)
+- helluva boss/hazbin hotel fans
 
 typology
 - ESTP
