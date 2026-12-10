@@ -1,24 +1,26 @@
 intro
 - soap / kins / claims
-- they / them but idm any
-- 🇭🇳 + 🇻🇪 + 🇵🇸
 - 15 yo
+- they / them
+- im hispanic
 
 byi
 - im a dry txter sorry but not really
 - terrible memory
-- might have adhd but im NOT diagnosed
+- suspecting adhd, in the process of getting diagnosed
 
 dni
-- extremely sensitive ppl
+- if u think white ppl can be systematically oppressed (they fucking cant)
+- if you think blackwashing is racist
+- edtwt/shtwt
+- sensitive ppl im not the person for yall
 - proshippers + other shippers
-- ichance shippers ichance legit sucks ass
+- ichance shippers u all r just funky idgaf
 - trump + ice + israel supporters
 - helluva boss/hazbin hotel fans
 
 typology
-- ESTP
+- ESTP (Se > Ti)
 - So8(w7)
 - Chol-Sang
 - VFEL (2143)
-
