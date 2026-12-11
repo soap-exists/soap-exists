@@ -5,6 +5,9 @@ intro
 - im hispanic
 
 byi
+- i dont use ttgs just tell me when u need them
+- im very blunt & i dont really sugarcoat things
+- im e8 so im aggressive i will kill you & smear shit everywhere
 - im a dry txter sorry but not really
 - terrible memory
 - suspecting adhd, in the process of getting diagnosed
