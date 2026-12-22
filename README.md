@@ -23,7 +23,7 @@ dni
 - helluva boss/hazbin hotel fans
 
 typology
-- ESTP (Se > Ti)
+- ESFP (Se > Fi)
 - So8(w7)
 - Chol-Sang
-- VFEL (2143)
+- VFLE (2123)
